@@ -20,4 +20,4 @@ Computer Engineering graduate (İstinye University, 2026) · C#/.NET & Python de
 
 ## Tech stack
 
-C# · .NET · WinForms · Python · NumPy · SQL / MySQL · MATLAB · Git
+C# · .NET · Entity Framework · WinForms · Python · NumPy · SQL / MySQL · MATLAB · Git
