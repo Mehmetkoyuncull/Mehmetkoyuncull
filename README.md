@@ -5,7 +5,7 @@ Computer Engineering graduate (İstinye University, 2026) · C#/.NET & Python de
 - 🔭 Supporting a **TÜBİTAK 2209-A** funded R&D project: an RGB–thermal fusion, event-triggered unmanned ground vehicle (UGV) prototype
 - 🎓 Capstone: **RAG-based industrial fault detection system** (group project, in collaboration with Beko)
 - 🌍 **Erasmus+** exchange at Universidad de Castilla-La Mancha (Spain), autonomous robotics projects
-- 🌱 Currently learning: Agile/Scrum
+- 🎯 Open to junior software developer roles
 - 💼 [LinkedIn](https://www.linkedin.com/in/mehmet-koyuncu-54830925b)
 
 ## Featured projects
