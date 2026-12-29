@@ -13,11 +13,11 @@ Computer Engineering graduate (İstinye University, 2026) · C#/.NET & Python de
 | Project | Description | Tech |
 |---|---|---|
 | [TSP-D Optimizer](https://github.com/Mehmetkoyuncull/TSPD-Optimizer) | Min-cost truck–drone delivery. Simulated Annealing beats the GRASP baseline (Ha et al., 2018) on 61 of 65 benchmark instances, ~4% lower cost | Python |
-| [Image Processing Algorithms](https://github.com/Mehmetkoyuncull/image-processing) | From-scratch implementations of Canny, Hough transform, histogram equalization/matching, segmentation and more | Python, NumPy |
+| [Image Processing Algorithms](https://github.com/Mehmetkoyuncull/image-processing) | Implementations of Canny edge detection, Hough transform, histogram equalization/matching, segmentation and more | Python, OpenCV, NumPy |
 | [Library Management System](https://github.com/Mehmetkoyuncull/LibraryManagementSystem) | Desktop app with layered architecture (Entities / DataAccess / Business / UI), loan tracking and fine calculation | C#, .NET, WinForms |
 | [Student Exam Management System](https://github.com/Mehmetkoyuncull/Student-Exam-Management-System-SEMS-) | 3NF-normalized MySQL schema, trigger-based business rules, stored procedures and a Python GUI | MySQL, Python |
 | [RGB-D Cameras](https://github.com/Mehmetkoyuncull/RGB-CAMERAS) | Research on RGB-D camera technologies and Intel RealSense based algorithms (Erasmus+) | Intel RealSense |
 
 ## Tech stack
 
-C# · .NET · Entity Framework · WinForms · Python · NumPy · SQL / MySQL · MATLAB · Git
+C# · .NET · Entity Framework · WinForms · Python · OpenCV · NumPy · SQL / MySQL · MATLAB · Git
